@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mi Bautizo y Primer Año</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+/* FONDO PLIM PLIM */
+
+body{
+margin:0;
+font-family:'Baloo 2',cursive;
+background:linear-gradient(135deg,#e53935,#1e88e5);
+background-size:400% 400%;
+animation:fondo 10s infinite alternate;
+overflow-x:hidden;
+}
+
+@keyframes fondo{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+/* GLOBOS */
+
+.balloon{
+
+position:fixed;
+bottom:-120px;
+
+width:60px;
+height:80px;
+
+border-radius:50% 50% 45% 45%;
+opacity:0.9;
+
+animation:subir linear infinite;
+
+}
+
+/* punta */
+
+.balloon::after{
+
+content:"";
+position:absolute;
+bottom:-8px;
+left:50%;
+transform:translateX(-50%);
+width:8px;
+height:10px;
+background:inherit;
+clip-path:polygon(50% 100%,0 0,100% 0);
+
+}
+
+/* cuerda */
+
+.balloon::before{
+
+content:"";
+position:absolute;
+bottom:-40px;
+left:50%;
+transform:translateX(-50%);
+width:2px;
+height:40px;
+background:#555;
+
+}
+
+@keyframes subir{
+
+0%{transform:translateY(0) rotate(0deg);}
+50%{transform:translateY(-60vh) rotate(3deg);}
+100%{transform:translateY(-120vh) rotate(-3deg);}
+
+}
+
+/* PANTALLA INICIO */
+
+.start{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#e53935,#1e88e5);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+z-index:10;
+
+}
+
+.start h1{
+font-family:'Dancing Script';
+font-size:70px;
+margin:0;
+}
+
+.start button{
+margin-top:20px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+background:#ffd600;
+}
+
+/* CONTENEDOR */
+
+.container{
+max-width:750px;
+margin:auto;
+padding:20px;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+color:white;
+padding:50px 20px;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+.hero h1{
+font-family:'Dancing Script';
+font-size:60px;
+margin:10px 0;
+}
+
+.plim{
+width:150px;
+margin-top:10px;
+animation:flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+/* SECCIONES */
+
+.section{
+background:rgba(255,255,255,0.95);
+border-radius:20px;
+padding:30px;
+margin:20px 0;
+text-align:center;
+}
+
+.section h2{
+color:#e53935;
+font-size:32px;
+}
+
+.section p{
+font-size:18px;
+line-height:1.6;
+}
+
+/* FAMILIA */
+
+.family h3{
+font-size:30px;
+color:#1e88e5;
+}
+
+.family p{
+font-size:23px;
+}
+
+/* CONTADOR */
+
+.timer{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+margin-top:15px;
+}
+
+.box{
+background:#f1f1f1;
+padding:10px;
+border-radius:15px;
+width:70px;
+}
+
+.box span{
+font-size:24px;
+font-weight:bold;
+color:#e53935;
+}
+
+/* GALERIA */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.gallery img{
+width:100%;
+height:auto;
+border-radius:10px;
+}
+
+/* IGLESIA */
+
+.iglesia img{
+width:100%;
+border-radius:15px;
+margin-top:10px;
+}
+
+/* BOTONES */
+
+.buttons{
+margin-top:15px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 25px;
+margin:8px;
+border-radius:30px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.location{background:#e53935;}
+.whatsapp{background:#25D366;}
+
+footer{
+text-align:center;
+color:white;
+font-size:18px;
+padding:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="start" id="start">
+
+<h1>Maddison</h1>
+
+<p>Mi Bautizo y Primer Año</p>
+
+<button onclick="abrir()">Abrir Invitación</button>
+
+</div>
+
+<div class="container">
+
+<section class="hero">
+
+<h2>Mi Bautizo y Primer Año</h2>
+
+<h1>Maddison Cruz Jimenez</h1>
+
+<img src="plimplim.gif" class="plim">
+
+</section>
+
+<section class="section">
+
+<h2>Un día muy especial</h2>
+
+<p>
+
+Hoy celebramos el primer año de vida de nuestra princesa y el inicio de su camino en la fe.
+
+<br><br>
+
+Hace un año llegó a nuestras vidas para llenarlas de amor, alegría y bendiciones.
+
+</p>
+
+</section>
+
+<section class="section family">
+
+<h3>Mis Papás</h3>
+
+<p>
+Sayra Lizbeth Jiménez Cano<br>
+Juan Brandon Cruz Lugo
+</p>
+
+<h3>Mis Padrinos</h3>
+
+<p>
+Yessica Villeda Cruz <br>
+Carlos Enrique Hernández Torres
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Cuenta regresiva</h2>
+
+<div class="timer">
+
+<div class="box">
+<span id="days">0</span>
+<p>Días</p>
+</div>
+
+<div class="box">
+<span id="hours">0</span>
+<p>Horas</p>
+</div>
+
+<div class="box">
+<span id="minutes">0</span>
+<p>Min</p>
+</div>
+
+<div class="box">
+<span id="seconds">0</span>
+<p>Seg</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Momentos de Maddison</h2>
+
+<div class="gallery">
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+<img src="foto4.jpg">
+<img src="foto5.jpg">
+<img src="foto6.jpeg">
+
+</div>
+
+</section>
+
+<section class="section iglesia">
+
+<h2>Ceremonia Religiosa</h2>
+
+<p>
+
+⛪ Parroquia de San Agustin Obispo 
+🕛 10:00 a.m.
+
+</p>
+
+<img src="iglesia.jpg">
+
+<div class="buttons">
+
+<a class="btn location"
+href="https://maps.app.goo.gl/NPSKZjUCFZRjxyWP7"
+target="_blank">
+
+Ubicación Iglesia
+
+</a>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Recepción</h2>
+
+<p>
+
+🎉 14:00 p.m.
+
+<br><br>
+
+Después de la ceremonia religiosa esperamos contar con su presencia para celebrar juntos este momento tan especial.
+
+</p>
+
+<div class="buttons">
+
+<a class="btn location"
+href="https://maps.app.goo.gl/ob9Dn7KqaTaf7nSBA"
+target="_blank">
+
+Ubicación Recepción
+
+</a>
+
+</div>
+
+</section>
+
+<div class="section">
+
+<a class="btn whatsapp"
+href="https://wa.me/527721438190?text=Confirmo%20mi%20asistencia%20al%20bautizo%20de%20Maddison">
+
+Confirmar asistencia
+
+</a>
+
+</div>
+
+<footer>
+
+¡Tu presencia será el mejor regalo para Maddison!
+
+</footer>
+
+</div>
+
+<audio id="music" loop preload="auto">
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+function abrir(){
+
+document.getElementById("start").style.display="none";
+
+var musica=document.getElementById("music");
+musica.volume=0.7;
+musica.play().catch(()=>{});
+
+}
+
+/* contador */
+
+const fecha=new Date("June 13, 2026 10:00:00").getTime();
+
+setInterval(()=>{
+
+const ahora=new Date().getTime();
+const d=fecha-ahora;
+
+days.innerHTML=Math.floor(d/(1000*60*60*24));
+hours.innerHTML=Math.floor((d%(1000*60*60*24))/(1000*60*60));
+minutes.innerHTML=Math.floor((d%(1000*60*60))/(1000*60));
+seconds.innerHTML=Math.floor((d%(1000*60))/1000);
+
+},1000);
+
+/* globos */
+
+for(let i=0;i<18;i++){
+
+let b=document.createElement("div");
+
+b.className="balloon";
+
+b.style.left=Math.random()*100+"%";
+
+b.style.background=["red","blue","yellow","green","orange"][Math.floor(Math.random()*5)];
+
+b.style.animationDuration=(8+Math.random()*5)+"s";
+
+document.body.appendChild(b);
+
+}
+
+</script>
+
+</body>
+</html>
